@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>cv-desk</title>
+    <meta name="description" content="Free CV and resume maker. No signup, no paywall at the download button. Write plain text, save a clean PDF with real text." />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <div class="edit">
+      <h1>cv-desk</h1>
+      <p>Write on this side, print to PDF from the other. No account, and no surprise payment at the download button.</p>
+      <div class="opts">
+        <label>Style<select id="look"><option value="plain">Plain</option><option value="serif">Classic</option><option value="bold">Bold</option></select></label>
+        <label>Paper<select id="paper"><option value="a4">A4</option><option value="letter">Letter</option></select></label>
+        <label>Text size<select id="size"><option>9.5</option><option selected>10.5</option><option>11.5</option></select></label>
+      </div>
+      <label class="grow">Your CV<textarea id="text" spellcheck="true"></textarea></label>
+      <p class="help"><code># Name</code> <code>## Section</code> <code>### Role | Company | Dates</code> <code>- point</code> <code>**bold**</code></p>
+      <div class="buttons">
+        <button id="print" type="button" class="main">Save as PDF</button>
+        <button id="save" type="button">Save text</button>
+        <label class="button">Open text<input id="open" type="file" accept=".md,.txt,text/plain,text/markdown" /></label>
+      </div>
+      <h2>Check before you send</h2>
+      <ul id="tips"></ul>
+      <p class="help">Your CV is kept in this browser only. <a href="https://github.com/z00mggwp/cv-desk">Source code</a></p>
+    </div>
+    <main><article id="page" class="page"></article></main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

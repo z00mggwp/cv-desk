@@ -1,0 +1,13 @@
+{
+  "name": "cv-desk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free CV maker in the browser: plain text in, clean PDF out",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/cv.test.js",
+    "lint": "node --check site/cv.js && node --check site/app.js",
+    "serve": "python -m http.server 8122 --directory site"
+  }
+}
